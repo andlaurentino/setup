@@ -18,7 +18,7 @@ copy-current-files:
 
 install-current-files:
 	cp ./dotfiles/.zshrc ~/
-	cp ./dotfiles/starship.toml ~/
+	cp ./dotfiles/starship.toml ~/.config/
 	cp ./dotfiles/.p10k.zsh ~/
 	cp ./dotfiles/.tmux.conf ~/
 	cp ./dotfiles/kitty.conf ~/.config/kitty/

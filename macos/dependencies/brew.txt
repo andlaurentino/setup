@@ -1,7 +1,6 @@
 zsh
 starship
-temux
-alacritty
+tmux
 neovim
 cursor
 git
@@ -14,8 +13,6 @@ docker-completion
 docker-compose
 kubernetes-cli
 helm
-terraform
-terragrunt
 lua
 go
 node
@@ -23,10 +20,11 @@ rustup-init
 python@3.14
 openjdk@17
 maven
-sbt
-scala@2.13
 hiddenbar
 rectangle
-arc
 notion
 bat
+zen
+gh
+claude-code
+ghostty
